@@ -1,4 +1,8 @@
-# backed-up
+# Backed Up
+
+<p align="center">
+  <img src="assets/backed-up-gopher.png" alt="The Go gopher in a NixOS headband, on the toilet with a GrapheneOS phone" width="320">
+</p>
 
 Make a GrapheneOS phone reproducible. `backed-up` captures your apps, permissions and settings over adb into `spec.json`, then applies that spec to a fresh install.
 
@@ -153,3 +157,7 @@ internal/spec/     spec.json types, read/write
 ```
 go vet ./... && go test ./...
 ```
+
+## Credits
+
+The Go gopher was designed by Renée French and is licensed under CC BY 4.0.
