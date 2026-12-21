@@ -11,7 +11,7 @@ Make a GrapheneOS phone reproducible. `backed-up` captures your apps, permission
 
 | For | Needs |
 |---|---|
-| Building | Go 1.22+ |
+| Building | Go 1.27+ |
 | `capture`, `apply` | `adb` (Android platform-tools), Linux or macOS |
 | `watch` | Linux, `notify-send` (libnotify), a notification server that supports the default action and keeps `critical` notifications on screen |
 | The phone | GrapheneOS (other Android should work, untested) with USB debugging on |

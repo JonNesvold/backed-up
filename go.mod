@@ -1,6 +1,6 @@
 module backed-up
 
-go 1.22
+go 1.27
 
 require github.com/ilyakaznacheev/cleanenv v1.5.0
 
