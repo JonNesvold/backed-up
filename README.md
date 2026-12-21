@@ -1,7 +1,7 @@
 <h1>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/backed-up-title-dark.png">
-    <img src="assets/backed-up-title-light.png" width="680" alt="Backed Up — the Go gopher in a NixOS headband, on the toilet with a GrapheneOS phone">
+    <img src="assets/backed-up-title-light.png" width="598" alt="Backed Up — the Go gopher in a NixOS headband, on the toilet with a GrapheneOS phone">
   </picture>
 </h1>
 
