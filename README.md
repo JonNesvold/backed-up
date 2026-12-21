@@ -1,6 +1,7 @@
-<img src="gogopher-grapheneos.png" align="right" width="180" alt="The Go gopher in a NixOS headband, on the toilet with a GrapheneOS phone">
-
-# Backed Up
+<h1>
+  <img src="assets/backed-up-gopher.png" width="128" align="middle" alt="The Go gopher in a NixOS headband, on the toilet with a GrapheneOS phone">
+  Backed Up
+</h1>
 
 Make a GrapheneOS phone reproducible. `backed-up` captures your apps, permissions and settings over adb into `spec.json`, then applies that spec to a fresh install.
 
